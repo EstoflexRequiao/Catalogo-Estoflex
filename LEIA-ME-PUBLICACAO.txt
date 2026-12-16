@@ -2,7 +2,7 @@ ESTOFLEX — CATÁLOGO DIGITAL
 ===========================
 
 Conteúdo:
-- index.html: catálogo com 22 modelos, carrossel, detalhes, ampliação e WhatsApp.
+- index.html: catálogo com 23 modelos, carrossel, detalhes, galeria de fotos adicionais, ampliação, download da imagem selecionada e WhatsApp.
 - sobre-nos.html: página institucional.
 - imagens/: fotografias, logo, favicon e imagem para compartilhamento.
 - LEIA-ME-PUBLICACAO.txt: orientações de publicação e SEO.
